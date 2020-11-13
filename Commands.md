@@ -19,3 +19,13 @@ Creates a new package into packages folder. The <package-name> param must be in 
 ```bash
 php artisan pipes:package create <package-name>
 ```
+
+### Make command
+
+#### Model
+
+Creates a new model into a package.
+
+```bash
+php artisan pipes:make model <ModelName> --package=<PackageName>
+```
