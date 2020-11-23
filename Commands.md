@@ -47,3 +47,20 @@ Creates a new action into a package.
 php artisan pipes:make action <ActionName> --package=<PackageName>
 ```
 
+#### List
+
+List all actions registered in the pipes package
+
+```bash
+php artisan pipes:list action --filter=<string-to-search>(optional)
+```
+
+### Controllers
+
+#### Create
+
+Creates a new controller into a package.
+
+```bash
+php artisan pipes:make controller <ControllerName> --package=<PackageName>
+```
